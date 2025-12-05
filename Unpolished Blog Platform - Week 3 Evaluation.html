@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unpolished Blog Platform - Week 3 Evaluation</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; vertical-align: top; }
+        th { background-color: #f8f9fa; font-weight: bold; }
+        .checkbox { font-family: monospace; }
+        .status-complete { color: #27ae60; font-weight: bold; }
+        .status-progress { color: #f39c12; font-weight: bold; }
+        .status-planned { color: #3498db; font-weight: bold; }
+        .highlight { background-color: #fff3cd; padding: 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+<h1>WEEK 3 EVALUATION: Literature Review + Advanced Profile System Implementation</h1>
+
+<h2>Section A – Group & Project Details</h2>
+
+<table>
+    <tr>
+        <th style="width: 30%;">Field</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td><strong>Week</strong></td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td><strong>Milestone</strong></td>
+        <td>Literature Review + Start Module 1 Implementation</td>
+    </tr>
+    <tr>
+        <td><strong>Project Title</strong></td>
+        <td>Unpolished - Modern Blog Management Platform with Advanced User Profiles</td>
+    </tr>
+    <tr>
+        <td><strong>Student Names & Roll Numbers</strong></td>
+        <td>
+            1. Gopi Yadav (2210991582)<br>
+            2. Vaishnavi Singh (2210992494)<br>
+            3. Devashish Chauhan (2210991499)<br>
+            4. Swayam Sharma (2210992434)
+        </td>
+    </tr>
+    <tr>
+        <td><strong>Project Supervisor / Guide Name</strong></td>
+        <td>Dr. Preeti Sharma<br>Email: Preeti@chitkara.edu.in<br>Mobile: 8396900418</td>
+    </tr>
+</table>
+
+<h2>Section B – Literature Review Summary (summarized references: tools, papers, system reviews, etc.)</h2>
+
+<table>
+    <tr>
+        <th style="width: 8%;">S. No.</th>
+        <th style="width: 30%;">Title / Paper / Tool</th>
+        <th style="width: 40%;">Key Insights / Contribution</th>
+        <th style="width: 22%;">Relevance to Project</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>React.js Official Documentation & Hooks Guide</td>
+        <td>Component-based architecture, state management with hooks, concurrent features, performance optimization techniques</td>
+        <td>Primary frontend framework - guides component design and state management for user profiles</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Hono.js Framework Documentation</td>
+        <td>Lightweight web framework for edge computing, serverless architecture, TypeScript support, middleware patterns</td>
+        <td>Backend API framework - enables fast, scalable profile and authentication endpoints</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Prisma ORM Documentation & Best Practices</td>
+        <td>Type-safe database operations, schema-first development, migration management, query optimization</td>
+        <td>Database layer - ensures type safety and efficient queries for user profile data management</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>"Clean Architecture" by Robert Martin</td>
+        <td>Separation of concerns, dependency inversion, modular design principles, maintainable code structure</td>
+        <td>Architectural guidance - influences project structure and component organization</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>JWT Authentication Best Practices (Auth0 Guide)</td>
+        <td>Stateless authentication, token security, refresh token patterns, secure storage practices</td>
+        <td>Authentication system - guides secure user session management and profile access control</td>
+    </tr>
+</table>
+
+<h2>Section C – Module 1 Implementation Plan</h2>
+
+<table>
+    <tr>
+        <th style="width: 25%;">Field</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td><strong>Module 1 Title</strong></td>
+        <td>Advanced User Profile System with Activity Tracking</td>
+    </tr>
+    <tr>
+        <td><strong>Objectives</strong></td>
+        <td>
+            - Implement comprehensive user profile management with personal information, social links, and privacy settings<br>
+            - Develop personal activity tracking system showing user interactions and content engagement<br>
+            - Create social networking features including following/follower relationships and user discovery<br>
+            - Build profile customization interface with image upload and cover photo functionality<br>
+            - Establish privacy controls and visibility settings for profile information
+        </td>
+    </tr>
+    <tr>
+        <td><strong>Technologies to be Used</strong></td>
+        <td>
+            <strong>Frontend:</strong> React.js 19, TypeScript, Tailwind CSS, Framer Motion, Lucide React<br>
+            <strong>Backend:</strong> Hono.js, Prisma ORM, PostgreSQL, JWT, bcryptjs<br>
+            <strong>Tools:</strong> Vite, ESLint, Cloudflare Workers, Vercel<br>
+            <strong>State Management:</strong> React Context API, Custom Hooks (useProfile, useFollow)<br>
+            <strong>Validation:</strong> Zod schemas for type-safe data validation
+        </td>
+    </tr>
+    <tr>
+        <td><strong>Planned Deliverables (by Week 4 examples)</strong></td>
+        <td>
+            - Functional user profile interface with comprehensive personal information management<br>
+            - Profile image and cover image upload system with optimization<br>
+            - Social media integration with platform linking and validation<br>
+            - Activity timeline showing user interactions and engagement history<br>
+            - Following/follower system with relationship management<br>
+            - Privacy settings interface with granular visibility controls<br>
+            - Personal statistics dashboard with reading history and engagement metrics<br>
+            - Profile customization features with real-time preview
+        </td>
+    </tr>
+    <tr>
+        <td><strong>Current Status</strong></td>
+        <td>
+            <span class="checkbox status-complete">☑ Planning</span> 
+            <span class="checkbox status-complete">☑ Coding Started</span> 
+            <span class="checkbox status-progress">☑ Partial Logic Working</span> 
+            <span class="checkbox status-progress">☐ UI Ready</span>
+            <br><br>
+            <div class="highlight">
+                <strong>Progress Details:</strong><br>
+                • Database schema implemented with User, AuthorProfile, and Follow models<br>
+                • Profile API endpoints created (GET, PUT /api/v1/profile/:username)<br>
+                • React components developed: Profile, ProfileHeader, ProfileStats, ProfileTabs<br>
+                • Custom hooks implemented: useProfile, useFollow for state management<br>
+                • Activity tracking components: ActivityTimeline, PersonalActivity<br>
+                • Social features: Following system, profile statistics display<br>
+                • UI components: EditProfileModal, SocialLinks, AboutSection<br>
+                • Currently integrating all components and testing functionality
+            </div>
+        </td>
+    </tr>
+</table>
+
+<h2>Section D – Technical Implementation Details</h2>
+
+<table>
+    <tr>
+        <th style="width: 25%;">Component</th>
+        <th>Implementation Status</th>
+        <th>Key Features</th>
+    </tr>
+    <tr>
+        <td><strong>Database Schema</strong></td>
+        <td><span class="status-complete">✅ Complete</span></td>
+        <td>User model with comprehensive profile fields, AuthorProfile for content creators, Follow relationships, Activity tracking fields</td>
+    </tr>
+    <tr>
+        <td><strong>Backend APIs</strong></td>
+        <td><span class="status-complete">✅ Complete</span></td>
+        <td>Profile CRUD operations, Follow/Unfollow endpoints, User statistics aggregation, Activity tracking APIs</td>
+    </tr>
+    <tr>
+        <td><strong>Frontend Components</strong></td>
+        <td><span class="status-progress">🔄 In Progress</span></td>
+        <td>Profile display, Edit modal, Activity timeline, Social links management, Statistics dashboard</td>
+    </tr>
+    <tr>
+        <td><strong>State Management</strong></td>
+        <td><span class="status-complete">✅ Complete</span></td>
+        <td>useProfile hook for profile data, useFollow hook for social interactions, Context API integration</td>
+    </tr>
+    <tr>
+        <td><strong>Authentication Integration</strong></td>
+        <td><span class="status-complete">✅ Complete</span></td>
+        <td>JWT-based profile access, Role-based permissions, Secure profile updates</td>
+    </tr>
+    <tr>
+        <td><strong>UI/UX Design</strong></td>
+        <td><span class="status-progress">🔄 In Progress</span></td>
+        <td>Responsive profile layouts, Interactive components, Modern design system with Tailwind CSS</td>
+    </tr>
+</table>
+
+<h2>Section E – Challenges & Solutions</h2>
+
+<table>
+    <tr>
+        <th style="width: 30%;">Challenge Faced</th>
+        <th style="width: 35%;">Solution Implemented</th>
+        <th style="width: 35%;">Learning Outcome</th>
+    </tr>
+    <tr>
+        <td>Complex database relationships for user profiles and social features</td>
+        <td>Used Prisma ORM with carefully designed schema including User, AuthorProfile, and Follow models with proper foreign key relationships</td>
+        <td>Understanding of relational database design and ORM best practices for social networking features</td>
+    </tr>
+    <tr>
+        <td>State management for profile data across multiple components</td>
+        <td>Implemented custom React hooks (useProfile, useFollow) with Context API for centralized state management</td>
+        <td>Advanced React patterns for complex state management and component communication</td>
+    </tr>
+    <tr>
+        <td>Real-time profile updates and social interactions</td>
+        <td>Optimistic updates in frontend with proper error handling and state synchronization</td>
+        <td>User experience optimization and error handling strategies in React applications</td>
+    </tr>
+</table>
+
+<h2>Section F – Next Week Planning</h2>
+
+<table>
+    <tr>
+        <th style="width: 25%;">Aspect</th>
+        <th>Week 4 Goals</th>
+    </tr>
+    <tr>
+        <td><strong>Primary Objectives</strong></td>
+        <td>Complete Module 1 (Advanced Profile System), Begin Module 2 (Content Management System), Implement rich text editor integration</td>
+    </tr>
+    <tr>
+        <td><strong>Deliverables</strong></td>
+        <td>Fully functional profile system, Image upload functionality, Activity tracking dashboard, Draft management system foundation</td>
+    </tr>
+    <tr>
+        <td><strong>Testing Plan</strong></td>
+        <td>Unit tests for profile components, Integration tests for profile APIs, User acceptance testing for profile workflows</td>
+    </tr>
+    <tr>
+        <td><strong>Documentation</strong></td>
+        <td>API documentation for profile endpoints, Component documentation, User guide for profile features</td>
+    </tr>
+</table>
+
+<h2>Faculty Feedback / Notes</h2>
+<div style="border: 2px solid #ddd; padding: 20px; margin-top: 30px; min-height: 150px;">
+    <em>(To be filled during weekly review session)</em>
+    <br><br>
+    <strong>Technical Progress Assessment:</strong>
+    <br>
+    .............................................................................................................................
+    <br><br>
+    <strong>Code Quality & Architecture:</strong>
+    <br>
+    .............................................................................................................................
+    <br><br>
+    <strong>Suggestions for Improvement:</strong>
+    <br>
+    .............................................................................................................................
+    <br><br>
+    <strong>Grade/Marks:</strong> _____ / 10
+</div>
+
+<p><strong>Submission Date:</strong> [To be filled]</p>
+<p><strong>Next Review Date:</strong> [To be filled]</p>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unpolished Blog Platform - Week 1 Template</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; vertical-align: top; }
+        th { background-color: #f8f9fa; font-weight: bold; }
+        .checkbox { font-family: monospace; }
+        .student-list { margin: 10px 0; }
+        .student-item { margin: 8px 0; padding: 5px; background-color: #f8f9fa; }
+        .feedback-section { border: 2px solid #ddd; padding: 20px; margin-top: 30px; min-height: 100px; }
+    </style>
+</head>
+<body>
+
+<h1>WEEK 1 TEMPLATE: Project Idea Finalization & Team Registration</h1>
+
+<h2>Section A – Group Information & Monitoring Log</h2>
+
+<table>
+    <tr>
+        <th>Field</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td><strong>Week 1 Milestone</strong></td>
+        <td>Project Idea Finalization & Team Registration</td>
+    </tr>
+    <tr>
+        <td><strong>Group ID / Team Name</strong></td>
+        <td>Unpolished Blog Platform Team</td>
+    </tr>
+</table>
+
+<h3>Student Names, Roll Numbers, Mobile No. and Email ID:</h3>
+
+<div class="student-list">
+    <div class="student-item">
+         - 
+        <strong>1. Gopi Yadav</strong> (2210991582)<br>
+        Mobile no:- 7800446177, Email id:- gopi1582.be22@chitkara.edu.in
+    </div>
+    <div class="student-item">
+        <strong>2. Vaishnavi Singh</strong> (2210992494)<br>
+        Mobile no:- 9569491190, Email id:- Vaishnavi2494.be22@chikara.edu.in
+    </div>
+    <div class="student-item">
+        <strong>3. Devashish Chauhan</strong> (2210991499)<br>
+        Mobile no:- 6395241320, Email id:- devashish1499.be22@chitkara.edu.in
+    </div>
+    <div class="student-item">
+        <strong>4. Swayam Sharma</strong> (2210992434)<br>
+        Mobile no:- 9996935010, Email id:- swayam2434.be22@chitkara.edu.in
+    </div>
+</div>
+
+<table>
+    <tr>
+        <td><strong>Project Supervisor/Guide Name</strong></td>
+        <td>Dr. Preeti Sharma</td>
+    </tr>
+    <tr>
+        <td><strong>Guide Email & Mobile Number</strong></td>
+        <td>Email: Preeti@chitkara.edu.in<br>Mobile: 8396900418</td>
+    </tr>
+    <tr>
+        <td><strong>Initial Comments by Guide</strong></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><strong>Guide Approval</strong></td>
+        <td><span class="checkbox">☐ Approved ☐ Revisions Needed</span></td>
+    </tr>
+    <tr>
+        <td><strong>Resubmission Date</strong></td>
+        <td></td>
+    </tr>
+</table>
+
+<h2>Section B – Project Idea Submission (To be filled by Student Team)</h2>
+
+<table>
+    <tr>
+        <th style="width: 25%;">Field</th>
+        <th>Student Input</th>
+    </tr>
+    <tr>
+        <td><strong>1. Domain/Field</strong></td>
+        <td>Web & Mobile Application</td>
+    </tr>
+    <tr>
+        <td><strong>2. Project Title</strong></td>
+        <td>Unpolished - Modern Blog Management Platform</td>
+    </tr>
+    <tr>
+        <td><strong>3. Problem Statement</strong></td>
+        <td>Content creators and readers lack a comprehensive, modern blogging platform that combines intuitive content creation, advanced engagement features, and seamless user experience. Existing platforms either lack rich text editing capabilities, proper SEO optimization, or fail to provide real-time analytics and engagement tracking for authors.</td>
+    </tr>
+    <tr>
+        <td><strong>4. Inputs</strong></td>
+        <td>User registration data (email, username, password, name), Blog content (title, rich text content, excerpts, featured images), User authentication credentials, Blog metadata (categories, tags, SEO information), User profile information (bio, social links, preferences), Search queries and filter parameters, User engagement actions (likes, bookmarks, comments)</td>
+    </tr>
+    <tr>
+        <td><strong>5. Outputs</strong></td>
+        <td>Responsive web interface for blog creation and management, Published blog posts with rich text formatting, User authentication tokens and session management, Blog feed with pagination and filtering, User dashboard with analytics and post management, Search results and content discovery, Real-time notifications and engagement metrics, SEO-optimized blog pages with metadata</td>
+    </tr>
+    <tr>
+        <td><strong>6. Functionalities (Minimum 6)</strong></td>
+        <td>
+            1. User Authentication & Authorization with JWT tokens and role-based access<br>
+            2. Rich Text Blog Editor with BlockNote supporting multimedia content<br>
+            3. Blog Status Management (draft, publish, archive, schedule posts)<br>
+            4. Content Discovery & Search with full-text search and filtering<br>
+            5. User Engagement System (like, bookmark, comment, follow functionality)<br>
+            6. Author Dashboard & Analytics with performance metrics<br>
+            7. SEO Optimization with meta tags and Open Graph support<br>
+            8. Real-time Caching with IndexedDB for improved performance
+        </td>
+    </tr>
+    <tr>
+        <td><strong>7. Use Cases</strong></td>
+        <td>A content creator signs up → Creates an account with profile setup → Uses rich text editor to write a blog post with images and formatting → Saves as draft and previews → Publishes the post with SEO metadata → Readers discover the post through search and categories → Engage with likes, bookmarks, and comments → Author tracks performance through analytics dashboard → Schedules future posts and manages content library.</td>
+    </tr>
+    <tr>
+        <td><strong>8. Tools & Technologies</strong></td>
+        <td>
+            <strong>Frontend:</strong> React, TypeScript, Vite, TailwindCSS, BlockNote Editor<br>
+            <strong>Backend:</strong> Hono (Cloudflare Workers), Node.js, TypeScript<br>
+            <strong>Database:</strong> PostgreSQL with Prisma ORM<br>
+            <strong>Authentication:</strong> JWT tokens, bcrypt for password hashing<br>
+            <strong>Deployment:</strong> Cloudflare Workers (backend), Vercel (frontend)<br>
+            <strong>Caching:</strong> IndexedDB for client-side caching<br>
+            <strong>Validation:</strong> Zod schemas for type-safe validation<br>
+            <strong>APIs:</strong> RESTful API design with proper HTTP status codes
+        </td>
+    </tr>
+    <tr>
+        <td><strong>9. Expected Team Roles</strong></td>
+        <td>
+            <strong>[Student Name 1]:</strong> Frontend Developer - React components, UI/UX design, responsive layouts, user interactions<br>
+            <strong>[Student Name 2]:</strong> Backend Developer - API development, database design, authentication, server-side logic<br>
+            <strong>[Student Name 3]:</strong> Full-Stack Developer - Integration, deployment, performance optimization, caching strategies<br>
+            <strong>[Student Name 4]:</strong> QA/Testing Engineer - Testing automation, bug tracking, performance testing, user acceptance testing
+        </td>
+    </tr>
+    <tr>
+        <td><strong>10. Methodology</strong></td>
+        <td>The project follows a modern full-stack web development approach using a client-server architecture. The frontend employs React with TypeScript for type safety and component-based development, while the backend uses serverless architecture with Cloudflare Workers for scalability. The system implements RESTful API design principles with JWT-based authentication, PostgreSQL database with ORM for data persistence, and client-side caching for optimal performance. The development methodology emphasizes modular design, schema-driven development, and progressive enhancement.</td>
+    </tr>
+</table>
+
+<h2>Faculty Feedback / Notes</h2>
+<div class="feedback-section">
+    <em>(To be filled during weekly review session or submitted in shared tracker)</em>
+    <br><br>
+    .............................................................................................................................
+    <br><br>
+    .............................................................................................................................
+    <br><br>
+    .............................................................................................................................
+    <br><br>
+    .............................................................................................................................
+</div>
+
+<p><strong>Note:</strong> Please fill in the actual student names, roll numbers, contact details, and guide information in the placeholders marked with square brackets [ ].</p>
+
+</body>
+</html>
